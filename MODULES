@@ -1,32 +1,48 @@
-[PRODUCT NAME] - MODULES
+[PRODUCT NAME] — MODULES
+ILL — Modular Lineage License, Version 1.0
 SPDX-License-Identifier: LicenseRef-ILL-1.0
 
-ILL - Modular Lineage License, version 1.0 (adapted)
+STATUS
 
-This file collects all Modules (Supplemental Terms) attached
-under ILL Section 6, one Module per block, each referencing
-its Author's chain entry (ILL 6.6).
+This Distribution has NO Modules (Supplemental Terms).
 
-================================================================
-MODULES
-================================================================
+A Module applies only when included in this file with the relevant
+Distribution. Each Module must be authored or authorised by a confirmed
+Author, identify its date, version and exact file scope, and comply with
+LICENSE Section 5. Modules cannot restrict or rewrite the base permissions,
+grant Commercial Use, or alter another Author’s or a Third-Party
+Component’s rights.
 
-This Product currently has NO Modules (Supplemental Terms).
+MODULE TEMPLATE
 
-Per ILL 6.6, a Module that is not listed in this file does not
-bind recipients of a Distribution. If a Module is attached in
-the future, add it below in the following form:
+Module [NUMBER] — [TITLE]
+Status:                 active | excluded from future distributions
+Author (NOTICE entry):  [CONFIRMED CHAIN ENTRY]
+Date / version:         [DATE / VERSION]
+Scope:                  [EXACT FILES / CONTRIBUTION]
+Applies to releases:    [RELEASES]
 
-----------------------------------------------------------------
-Module 1 - [Name or stable pseudonym]
-----------------------------------------------------------------
-- Author (chain entry):  [reference to NOTICE chain entry]
-- Date of attachment:    [DATE]
-- Scope:                 [specific files or additions]
-- Text:                  [the Supplemental Terms]
+Supplemental permission or clarification:
+[INSERT CLEAR, COMPLETE TEXT.]
 
-Validity conditions: ILL 6.3 and 6.4 (a Module may only add
-terms; it must not contradict the base License or any previous
-Module, must not grant Commercial Use rights, must not impose
-fees or field-of-use/ethical-use/visible-attribution
-conditions on Non-Commercial use).
+If correcting or excluding an earlier Module:
+Earlier Module:         [REFERENCE]
+Action:                 [clarification / correction / exclusion]
+Reason:                 [REASON]
+Effective for:          [FUTURE DISTRIBUTIONS FROM DATE / RELEASE]
+
+VALIDITY CHECK
+
+Before publication, confirm that the Module:
+1. is authorised by the identified Author;
+2. applies only to that Author’s files or original additions;
+3. is included with the relevant Distribution and has precise scope;
+4. does not contradict or weaken LICENSE 1.0 or an earlier valid Module;
+5. does not impose fees, accounts, technical restrictions, field-of-use,
+   ethical-use or extra visible-attribution conditions on base permissions;
+6. does not grant Commercial Use or change third-party terms.
+
+Exclusion affects future Distributions only. Copies already distributed
+remain subject to the License Stack supplied with those copies, except as
+mandatory law requires otherwise. Where exactly two confirmed Authors
+disagree on an exclusion, the Module remains in force (LICENSE Section 5.4).

@@ -1,91 +1,95 @@
 [PRODUCT NAME]
-Copyright (C) [YEAR] [AUTHOR NAME]. All rights reserved.
+Copyright (C) [YEAR] [ORIGINAL AUTHOR / RIGHTSHOLDER]
 
-License: ILL - Modular Lineage License, version 1.0 (adapted)
+ILL — Modular Lineage License, Version 1.0 — Public Edition
 SPDX-License-Identifier: LicenseRef-ILL-1.0
 
-This file records the Authorship Chain, the Commercial
-Rightsholder designation and the list of Third-Party
-Components, as required by ILL-1.0 (Sections 1.8, 1.16, 2
-and 8.2 of the LICENSE file).
+This file identifies the ILL Files, records the Authorship Chain, identifies
+Commercial Rightsholders and lists Third-Party Components. It is an
+administrative record, not independent proof of ownership or authority.
+See LICENSE.
 
-================================================================
-1. AUTHORSHIP CHAIN (ILL Section 4)
-================================================================
+1. PRODUCT
 
-The chain is ordered and cumulative. It must never be
-shortened, reordered or rewritten; corrections are made by
-additional entries referencing the corrected ones (ILL 4.3).
+Product:              [PRODUCT NAME]
+Release / version:    [VERSION]
+Release date:         [YYYY-MM-DD]
+Official repository:  [URL]
+License:              ILL 1.0
 
-----------------------------------------------------------------
-Chain entry 1 - Original Author
-----------------------------------------------------------------
-- Author:        [AUTHOR NAME or stable pseudonym]
-- Date/Version:  [DATE] / [VERSION]
-- Changes:       Initial release of [PRODUCT NAME]:
-                 [brief description of the work]
-- Contact:       [e-mail / URL]
+ILL Files (exact paths, directories or manifest reference):
+- [PATH OR MANIFEST]
 
-[Template for all subsequent entries]
+Excluded files / components:
+- [PATHS OR “None known”]
 
-----------------------------------------------------------------
-Chain entry N - [Name or stable pseudonym]
-----------------------------------------------------------------
-- Author:        [Name or stable pseudonym]
-- Date/Version:  [DATE] / [VERSION]
-- Changes:       [brief description of the changes made]
-- Status:        confirmed | unconfirmed (ILL 1.8)
-- Contact:       [optional]
+2. AUTHORSHIP CHAIN
 
-================================================================
-2. COMMERCIAL RIGHTSHOLDER (ILL Section 8.2)
-================================================================
+Entries are cumulative and ordered. Add confirmed authors at the end.
+Record corrections transparently; do not silently delete or rewrite history.
+Do not publish unnecessary personal information.
 
-For ALL ILL Files of this Product, unless a more specific
-designation is listed below, the Commercial Rightsholder is:
+Entry 1 — Original Author
+Name / stable pseudonym: [NAME]
+Capacity:                [individual / entity / representative]
+Date / release:          [DATE / VERSION]
+Contribution:            [DESCRIPTION]
+Rights basis:            [original author / assignment / written authority]
+Status:                  confirmed
+Public contact:          [OPTIONAL]
+Notices contact (LICENSE Section 9.4): [EMAIL / ADDRESS]
+Commercial contact:      [OPTIONAL; authority must be documented separately]
 
-    [AUTHOR NAME or ENTITY]
+Entry 2 — Modifying Author
+Name / stable pseudonym: [NAME]
+Capacity:                [individual / entity / representative]
+Date / release:          [DATE / VERSION]
+Contribution:            [DESCRIPTION]
+Rights basis:            [author / employer assignment / written authority]
+Consent record:          [REFERENCE AND DATE]
+Status:                  [confirmed / unconfirmed]
+Notices contact (LICENSE Section 9.4): [EMAIL / ADDRESS]
+Commercial authority:    [none / separate written authority reference]
 
-Contact for Commercial Agreements: [e-mail / URL]
+[Repeat for each author. Do not mark an entry confirmed until origin,
+authority and required consent have been checked.]
 
-Component-specific designations (if any):
+3. COMMERCIAL RIGHTSHOLDERS
 
-    [path / component]  ->  Commercial Rightsholder: [name]
+Default: each Author controls Commercial Use permissions for that Author’s
+own ILL Files, unless a separate written authorisation states otherwise.
+A project contact is not automatically authorised to license every
+contribution.
 
-(Per ILL 8.2, a designation covering another Author's ILL
-Files is valid only if recorded here AND confirmed by that
-Author in writing.)
+Contribution / files:    [PATH OR CHAIN ENTRY]
+Author:                  [AUTHOR]
+Authorised representative (if any): [NAME / ENTITY]
+Authority record:        [DOCUMENT REFERENCE AND DATE]
+Scope / limits:          [DETAILS]
 
-================================================================
-3. THIRD-PARTY COMPONENTS (ILL Sections 1.4 and 2)
-================================================================
+[Repeat as necessary.]
 
-The following components are Third-Party Components. They
-are NOT licensed under ILL, remain under their own licenses,
-and the ILL terms - including the Non-Commercial Use
-restriction and the fee prohibition - do not apply to them.
+4. THIRD-PARTY COMPONENTS
 
-| Component | Version | License | Location |
-|-----------|---------|---------|----------|
-| [name]    | [ver]   | [license, e.g. MIT] | [path]   |
+These components are not licensed under ILL. Preserve their original
+licenses, notices and source obligations.
 
-[If there are none, state explicitly: "This Product contains
-no Third-Party Components." - an empty section is ambiguous.]
+| Component | Version | Rightsholder | License | Location | Changes |
+|-----------|---------|--------------|---------|----------|---------|
+| [NAME]    | [VER]   | [HOLDER]     | [LICENSE] | [PATH] | [DETAILS] |
 
-================================================================
-4. OTHER NOTICES
-================================================================
+If none, state: “No identified Third-Party Components in this release.”
 
-- Trademarks: [names/marks are not licensed by ILL, Section 9]
-- Official repository: [URL] (see CONTRIBUTING)
-- Modules (Supplemental Terms): see the MODULES file at the
-  repository root; a Module not listed there does not bind
-  recipients of a Distribution (ILL 6.6).
-- Copyleft adjacency (ILL 1.7, 2.2, 2.4, corrective revision
-  F13 of 2026-10-25): interaction of GPL-licensed or other
-  strong-copyleft Third-Party Components with the ILL Files
-  solely through documented public APIs, ordinary process
-  boundaries or standard system calls does not subject those
-  components to ILL and does not restrict their own licenses.
+5. MODULES
 
-Questions: [contact from the Authorship Chain above].
+Applicable Modules are listed in the MODULES file accompanying the
+Distribution. A Module not included there does not bind that recipient.
+
+6. MARKS AND CONTACTS
+
+Product names / marks: [LIST OR “None claimed”]
+General contact:       [EMAIL / URL]
+Security contact:      [EMAIL / URL, OPTIONAL]
+Legal notices contact (LICENSE Section 9.4): [EMAIL / ADDRESS — REQUIRED]
+
+No trademark or endorsement rights are granted by ILL.
